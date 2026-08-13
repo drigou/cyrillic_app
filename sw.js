@@ -1,4 +1,7 @@
-const CACHE_NAME = 'cyrillic-app-v1';
+// Bump this on every deploy that changes any cached file, so old caches get
+// purged and installed/offline copies of the app pick up the change instead
+// of being stuck on stale content indefinitely.
+const CACHE_NAME = 'cyrillic-app-v2';
 const ASSETS = [
   './',
   './index.html',
@@ -31,20 +34,21 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Network-first: always try to serve the latest version when online, and
+// only fall back to the cached copy when offline. This trades a little bit
+// of offline-load speed for never showing stale content to someone who has
+// a connection — important for an app whose content keeps getting refined.
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const network = fetch(event.request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const clone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          }
-          return response;
-        })
-        .catch(() => cached);
-      return cached || network;
-    })
+    fetch(event.request)
+      .then((response) => {
+        if (response && response.status === 200) {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return response;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
