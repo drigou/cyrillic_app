@@ -69,8 +69,8 @@
 
     app.innerHTML = `
       <section class="intro-card">
-        <p><strong>36 letters</strong> — the 33 used in Russian, plus <strong>Ң, Ө, Ү</strong>, which exist only in Kyrgyz. Tap a letter for its sound, an Arabic-script pronunciation guide, and example words.</p>
-        <p class="disclaimer">Arabic-script guides are phonetic approximations, not a formal standard — Arabic lacks a few Slavic/Turkic sounds, so some entries borrow letters from Persian/Kurdish/Central-Asian Arabic-script traditions (پ چ ژ گ ۋ ڭ ۆ). Kyrgyz word lists were compiled carefully but aren't verified by a native speaker.</p>
+        <p><strong>36 letters</strong> — the 33 used in Russian, plus <strong>Ң, Ө, Ү</strong>, which exist only in Kyrgyz. Tap a letter for its sound, a Latin-letter pronunciation guide, and example words.</p>
+        <p class="disclaimer">Latin-letter spellings are a practical romanization for reading, not a formal linguistic standard. Kyrgyz word lists were compiled carefully but aren't verified by a native speaker.</p>
       </section>
       <div class="letter-grid">${cards}</div>
     `;
@@ -138,10 +138,10 @@
           </div>
         </div>
 
-        <div class="arabic-card">
-          <div class="arabic-label">Pronounced roughly like (Arabic script)</div>
-          <div class="arabic-glyph" dir="rtl" lang="ar">${escapeHtml(letter.arabic)}</div>
-          ${letter.arabicNote ? `<div class="arabic-note">${escapeHtml(letter.arabicNote)}</div>` : ''}
+        <div class="latin-card">
+          <div class="latin-label">Written in the Latin (English) alphabet as</div>
+          <div class="latin-glyph">${escapeHtml(letter.latin)}</div>
+          ${letter.latinNote ? `<div class="latin-note">${escapeHtml(letter.latinNote)}</div>` : ''}
         </div>
 
         ${silentNote}

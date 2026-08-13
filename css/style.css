@@ -239,7 +239,7 @@ main {
 .play-btn svg { width: 18px; height: 18px; fill: currentColor; }
 .play-btn.playing { transform: scale(0.9); }
 
-.arabic-card {
+.latin-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -249,7 +249,7 @@ main {
   text-align: center;
 }
 
-.arabic-label {
+.latin-label {
   font-size: 0.78rem;
   color: var(--text-muted);
   margin-bottom: 6px;
@@ -257,12 +257,14 @@ main {
   letter-spacing: 0.03em;
 }
 
-.arabic-glyph {
+.latin-glyph {
   font-size: 2.4rem;
-  font-family: "Noto Naskh Arabic", "Traditional Arabic", "Arial", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent);
 }
 
-.arabic-note {
+.latin-note {
   font-size: 0.8rem;
   color: var(--text-muted);
   margin-top: 8px;
