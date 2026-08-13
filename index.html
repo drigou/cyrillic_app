@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Cyrillic Alphabet</title>
+  <meta name="description" content="Learn the Cyrillic alphabet with Arabic-script pronunciation guides, Russian &amp; Kyrgyz example words, and spoken audio." />
+  <meta name="theme-color" content="#1e3a8a" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header-inner">
+      <span class="app-logo" aria-hidden="true">Ж</span>
+      <h1>Cyrillic Alphabet</h1>
+    </div>
+    <nav class="tabs" aria-label="Main sections">
+      <button class="tab-btn" data-route="alphabet">Alphabet</button>
+      <button class="tab-btn" data-route="phrases">Phrases</button>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data/letters.js"></script>
+  <script src="js/data/words-ru.js"></script>
+  <script src="js/data/words-ky.js"></script>
+  <script src="js/data/phrases.js"></script>
+  <script src="js/tts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

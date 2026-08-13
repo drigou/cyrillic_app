@@ -1,0 +1,19 @@
+{
+  "name": "cyrillic_app",
+  "version": "1.0.0",
+  "description": "Installable web app for learning the Cyrillic alphabet through Russian and Kyrgyz, with Arabic-script pronunciation guides and text-to-speech audio.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "make-icons": "node scripts/make-icons.js"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0",
+    "playwright": "^1.47.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drigou/cyrillic_app.git"
+  },
+  "license": "ISC"
+}
