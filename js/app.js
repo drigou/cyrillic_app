@@ -144,6 +144,12 @@
           ${letter.latinNote ? `<div class="latin-note">${escapeHtml(letter.latinNote)}</div>` : ''}
         </div>
 
+        <div class="cursive-card">
+          <div class="cursive-label">Handwritten (cursive) form</div>
+          <div class="cursive-glyph">${letter.upper}&nbsp;${letter.lower}</div>
+          ${letter.cursive ? `<div class="cursive-note">${escapeHtml(letter.cursive)}</div>` : ''}
+        </div>
+
         ${silentNote}
 
         <div class="word-section">
