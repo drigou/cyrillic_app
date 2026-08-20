@@ -7,12 +7,13 @@ A mobile-friendly, installable web app for learning the Cyrillic alphabet throug
 - **Alphabet** — all 36 Cyrillic letters used by Russian and/or Kyrgyz (the 33 shared with Russian, plus Ң, Ө, Ү which exist only in Kyrgyz). Each letter shows:
   - How it's pronounced (English description) and what it's called in the alphabet
   - A **Latin-letter (English alphabet)** pronunciation guide, e.g. Ж → "zh", Ш → "sh"
+  - A **cursive (handwritten) form**, uppercase and lowercase, as one example of what the letter looks like written by hand
   - Up to 10 example words in **Russian** and up to 10 in **Kyrgyz** that start with (or, for a few letters that structurally never start a word, contain) that letter, each with a transliteration, English meaning, and a play button
 - **Phrases** — everyday greetings, courtesy phrases, questions, and numbers 1–10, in Russian and Kyrgyz side by side, each with a play button
 
 Audio is generated live using your device's built-in text-to-speech engine (the Web Speech API) — there are no bundled audio files. Russian is well supported on virtually all Android phones. Kyrgyz voice support varies by device/browser; where no Kyrgyz voice is installed, the app tells you and falls back to a substitute voice.
 
-**A note on accuracy:** the Latin-letter spellings are a practical romanization for reading, not a formal linguistic standard, and the Kyrgyz vocabulary, while compiled carefully, has not been checked by a native speaker — treat it as a study aid rather than an authoritative source.
+**A note on accuracy:** the Latin-letter spellings are a practical romanization for reading, not a formal linguistic standard, and the Kyrgyz vocabulary, while compiled carefully, has not been checked by a native speaker — treat it as a study aid rather than an authoritative source. The cursive form is one representative handwriting style (the "Bad Script" Google Font, OFL licensed, chosen for having complete coverage of all 36 letters) — real handwriting varies by person and region. It's loaded from Google Fonts, so it needs an internet connection the first time; after that the browser caches it.
 
 ## Running it locally
 
