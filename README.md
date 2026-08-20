@@ -7,12 +7,13 @@ A mobile-friendly, installable web app for learning the Cyrillic alphabet throug
 - **Alphabet** — all 36 Cyrillic letters used by Russian and/or Kyrgyz (the 33 shared with Russian, plus Ң, Ө, Ү which exist only in Kyrgyz). Each letter shows:
   - How it's pronounced (English description) and what it's called in the alphabet
   - A **Latin-letter (English alphabet)** pronunciation guide, e.g. Ж → "zh", Ш → "sh"
+  - A **handwritten (cursive)** form of the letter, shown in italic alongside a note on how it tends to be written by hand — several letters look quite different in cursive than in print (e.g. т often gets an overline and reads like "m", ш/и/л/м are easy to mix up, д grows a loop below the line)
   - Up to 10 example words in **Russian** and up to 10 in **Kyrgyz** that start with (or, for a few letters that structurally never start a word, contain) that letter, each with a transliteration, English meaning, and a play button
 - **Phrases** — everyday greetings, courtesy phrases, questions, and numbers 1–10, in Russian and Kyrgyz side by side, each with a play button
 
 Audio is generated live using your device's built-in text-to-speech engine (the Web Speech API) — there are no bundled audio files. Russian is well supported on virtually all Android phones. Kyrgyz voice support varies by device/browser; where no Kyrgyz voice is installed, the app tells you and falls back to a substitute voice.
 
-**A note on accuracy:** the Latin-letter spellings are a practical romanization for reading, not a formal linguistic standard, and the Kyrgyz vocabulary, while compiled carefully, has not been checked by a native speaker — treat it as a study aid rather than an authoritative source.
+**A note on accuracy:** the Latin-letter spellings are a practical romanization for reading, not a formal linguistic standard, the cursive notes describe common handwriting tendencies rather than one official standard (handwriting varies by writer), and the Kyrgyz vocabulary, while compiled carefully, has not been checked by a native speaker — treat it all as a study aid rather than an authoritative source.
 
 ## Running it locally
 
